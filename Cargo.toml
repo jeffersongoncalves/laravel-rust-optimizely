@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-optimizely"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Optimizely REST API v2 client for Laravel for Rust: projects, experiments and results, campaigns, audiences, events and pages"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-optimizely"
+keywords = ["laravel", "optimizely", "ab-testing", "experiments", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
