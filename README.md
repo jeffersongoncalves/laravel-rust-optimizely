@@ -2,6 +2,10 @@
 
 # Laravel Rust Optimizely
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-optimizely?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-optimizely/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-optimizely/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-optimizely/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-optimizely?style=flat-square)](LICENSE.md)
+
 [Optimizely](https://www.optimizely.com/) REST API v2 client for [Laravel for Rust](https://laravel.com/rust): projects, experiments and results, campaigns, audiences, events and pages.
 
 Rust port of [jeffersongoncalves/laravel-optimizely](https://github.com/jeffersongoncalves/laravel-optimizely). The resource objects are flattened into methods, and `project(id)` gives a client for another project instead of a per-call project argument.
