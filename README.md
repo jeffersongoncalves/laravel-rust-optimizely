@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-optimizely](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-optimizely = "0.1"
+jeffersongoncalves-laravel-rust-optimizely = "0.1"
 ```
 
 ```rust

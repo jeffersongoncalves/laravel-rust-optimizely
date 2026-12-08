@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-optimizely"
+name = "jeffersongoncalves-laravel-rust-optimizely"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Optimizely REST API v2 client for Laravel for Rust: projects, exp
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-optimizely"
 keywords = ["laravel", "optimizely", "ab-testing", "experiments", "api-client"]
+
+[lib]
+name = "laravel_rust_optimizely"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
